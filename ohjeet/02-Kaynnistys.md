@@ -4,7 +4,7 @@
 
 CMD avaa **Asetukset → Sovellukset → Käynnistys**. Saat jättää kaikki kytkimet ennalleen. Jos muutat jotain, ota ensin kuva alkuperäisestä valinnasta. Alla oleva kuva näyttää toisen reitin Tehtävienhallinnan kautta.
 
-**[Lataa 02-Kaynnistys.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/02-Kaynnistys.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
+**[Lataa 02-Kaynnistys.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.0/02-Kaynnistys.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
 
 Jos käytät kuvan latausnuolta, avaa ensin **Tarkista komennot**. Kuvan esimerkin sijaan valitse **02-Kaynnistys.cmd**.
 

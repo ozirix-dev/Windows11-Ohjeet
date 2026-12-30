@@ -4,7 +4,7 @@
 
 **Tee testi hidastelun aikana.** CMD näyttää muistin käytön ja viiden suoritinmittauksen keskiarvon. Katso levyn kuormitus Tehtävienhallinnasta. Mitään ohjelmaa ei suljeta.
 
-**[Lataa 01-Hitaus.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/01-Hitaus.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
+**[Lataa 01-Hitaus.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.0/01-Hitaus.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
 
 Jos käytät kuvan latausnuolta, avaa ensin **Tarkista komennot**. Kuvan esimerkin sijaan valitse **01-Hitaus.cmd**.
 

@@ -4,7 +4,7 @@
 
 Kirjaa ensin virhekoodi ja päivityksen KB-numero, jos ne näkyvät. CMD avaa vianmäärityksen asetukset. Jatka alla kohdasta 3. Työkalu ei nollaa päivityspalvelua tai poista välimuistia omin päin.
 
-**[Lataa 05-Paivitykset.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/05-Paivitykset.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
+**[Lataa 05-Paivitykset.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.0/05-Paivitykset.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
 
 Jos käytät kuvan latausnuolta, avaa ensin **Tarkista komennot**. Kuvan esimerkin sijaan valitse **05-Paivitykset.cmd**.
 
