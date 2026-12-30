@@ -4,7 +4,7 @@
 
 **Jos näet kriittisen varoituksen, kopioi tärkeimmät tiedostot toiselle levylle heti.** Jos levy katoaa tai luku epäonnistuu, lopeta ylimääräiset kokeilut ja kysy apua. CMD näyttää fyysiset levyt sekä niiden ilmoittaman tilan ja mahdollisen lämpötilan.
 
-**[Lataa 10-SSD.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.0/10-SSD.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
+**[Lataa 10-SSD.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.1/10-SSD.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
 
 Jos käytät kuvan latausnuolta, avaa ensin **Tarkista komennot**. Kuvan esimerkin sijaan valitse **10-SSD.cmd**.
 

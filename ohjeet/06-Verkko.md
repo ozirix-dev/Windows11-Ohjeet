@@ -4,7 +4,7 @@
 
 CMD tarkistaa oletusreitin, tekee nimihaun ja kokeilee TCP-yhteyttä osoitteen `www.microsoft.com` porttiin 443. Kohde näkee yhteyden tavalliseen tapaan. Testi ei muuta asetuksia. Jos netti on jo poikki, käytä ensin alla olevia vaiheita.
 
-**[Lataa 06-Verkko.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.0/06-Verkko.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
+**[Lataa 06-Verkko.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.1/06-Verkko.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
 
 Jos käytät kuvan latausnuolta, avaa ensin **Tarkista komennot**. Kuvan esimerkin sijaan valitse **06-Verkko.cmd**.
 

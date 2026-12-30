@@ -6,7 +6,7 @@ Käytä tätä, jos Windowsin omat toiminnot kaatuilevat tai tiedostoja epäill�
 
 CMD kysyy **K** (korjaa) tai **E** (poistu). Se voi pyytää järjestelmänvalvojan lupaa kahdesti. Hyväksy vain itse käynnistämäsi Windowsin työkalut. Ensimmäinen korjaa Windowsin korjaustiedostoja, toinen tarkistaa järjestelmätiedostot. Odota rauhassa ja lue toisen ikkunan tulos ennen näppäimen painamista.
 
-**[Lataa 04-Korjaus.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.0/04-Korjaus.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
+**[Lataa 04-Korjaus.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.1/04-Korjaus.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
 
 Jos käytät kuvan latausnuolta, avaa ensin **Tarkista komennot**. Kuvan esimerkin sijaan valitse **04-Korjaus.cmd**.
 

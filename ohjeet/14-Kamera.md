@@ -23,8 +23,8 @@ Jos asetusta hallitsee organisaatio, kysy ylläpidolta. Peru tarpeeton lupa sama
 
 ## Vaihtoehtoinen komentotiedosto
 
-**Avaa mikrofonin tietosuoja.** Apuri avaa vain ikkunan. Tiedosto on allekirjoittamaton. [Tarkista komennot](https://github.com/ozirix-dev/Windows11-Ohjeet/blob/v1.1.0/cmd/14-Kamera.cmd) ennen käyttöä. Älä ohita suojausta.
+**Avaa mikrofonin tietosuoja.** Apuri avaa vain ikkunan. Tiedosto on allekirjoittamaton. [Tarkista komennot](https://github.com/ozirix-dev/Windows11-Ohjeet/blob/v1.1.1/cmd/14-Kamera.cmd) ennen käyttöä. Älä ohita suojausta.
 
-[![Lataa 14-Kamera.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.0/14-Kamera.cmd)
+[![Lataa 14-Kamera.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.1/14-Kamera.cmd)
 
 Paina **Windows + E**, avaa **Lataukset** ja tarkista nimi **14-Kamera.cmd** ennen kaksoisnapsautusta. Jos avaaminen estetään, noudata yllä olevia ohjeita ilman tiedostoa.

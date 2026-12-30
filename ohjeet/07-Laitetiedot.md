@@ -4,7 +4,7 @@
 
 CMD näyttää valmistajan, mallin, suorittimen, muistin ja Windows-tiedot. Se ei tallenna raporttia tai lähetä tietoja. Voit kirjoittaa tarvitsemasi rivit muistiin.
 
-**[Lataa 07-Laitetiedot.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.0/07-Laitetiedot.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
+**[Lataa 07-Laitetiedot.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.1/07-Laitetiedot.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
 
 Jos käytät kuvan latausnuolta, avaa ensin **Tarkista komennot**. Kuvan esimerkin sijaan valitse **07-Laitetiedot.cmd**.
 
