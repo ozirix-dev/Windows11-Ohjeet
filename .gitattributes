@@ -1,0 +1,2 @@
+*.cmd -text diff whitespace=cr-at-eol
+*.png binary
