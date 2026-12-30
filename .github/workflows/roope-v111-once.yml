@@ -1,0 +1,38 @@
+name: Roope 3.1 Windows verification
+on:
+  push:
+    branches: ['test/roope-v111-d523adf']
+permissions: {}
+jobs:
+  verify:
+    if: github.repository == 'ozirix-dev/Windows11-Ohjeet' && github.event.before == 'd523adfd7d5a56aa5cf8a665fb99542998940662' && github.run_attempt == 1
+    runs-on: windows-2025
+    timeout-minutes: 5
+    steps:
+      - name: Verify the published version using cmd.exe and PowerShell
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if (-not $IsWindows) { throw 'Windows required' }
+          $rev = 'd523adfd7d5a56aa5cf8a665fb99542998940662'
+          $env:GIT_TERMINAL_PROMPT = '0'
+          git init --quiet roope
+          if ($LASTEXITCODE) { throw 'git init failed' }
+          Set-Location roope
+          git fetch --quiet --depth=1 --no-tags https://github.com/ozirix-dev/Windows11-Ohjeet.git $rev
+          if ($LASTEXITCODE) { throw 'git fetch failed' }
+          git -c core.autocrlf=false checkout --quiet --detach $rev
+          if ($LASTEXITCODE -or (git rev-parse HEAD) -ne $rev) { throw 'Wrong version' }
+          $hash = (Get-FileHash -LiteralPath .\Roope-testi.ps1 -Algorithm SHA256).Hash
+          if ($hash -ne 'c78b8df359c438544597cef8aedac1e726a92183107a2e1fda70a7694fd2ed5b') { throw 'Wrong test script' }
+          Write-Host "Source $rev / PS $($PSVersionTable.PSVersion) / $([Environment]::OSVersion.VersionString)"
+          $report = @(pwsh -NoLogo -NoProfile -NonInteractive -File .\Roope-testi.ps1)
+          $result = $LASTEXITCODE
+          $report | ForEach-Object { Write-Host $_ }
+          if ($result -ne 0) { throw "Probe failed ($result)" }
+          foreach ($must in 'SHA-256 19/19','kansionvaihto 2/2','cmd.exe 82/82','testitiedoilla 28/28','PASS | 19 CMD | 2 kansionvaihtoa') {
+            if (-not ($report -join "`n").Contains($must)) { throw "Missing $must" }
+          }
+          if (git -c core.autocrlf=false status --porcelain) { throw 'Working tree changed' }
+          if ($LASTEXITCODE) { throw 'git status failed' }
+          Write-Host 'PASS 112/112'
