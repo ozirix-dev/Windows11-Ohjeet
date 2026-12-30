@@ -4,7 +4,9 @@
 
 CMD avaa järjestelmän suojausikkunan. **Piste syntyy vasta, kun valitset Luo ja saat vahvistuksen.** Järjestelmänvalvojan oikeuksia voidaan tarvita. Kopioi omat tiedostot erikseen talteen.
 
-**[Lataa 09-Palautuspiste.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/raw/refs/heads/main/cmd/09-Palautuspiste.cmd)** · [Näin lataat tiedoston](../Roope-GitHub-lataus.png)
+**[Lataa 09-Palautuspiste.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/09-Palautuspiste.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
+
+Jos käytät kuvan latausnuolta, avaa ensin **Tarkista komennot**. Kuvan esimerkin sijaan valitse **09-Palautuspiste.cmd**.
 
 Tallenna tiedosto **Lataukset**-kansioon. Paina **Windows + E**, avaa **Lataukset** ja kaksoisnapsauta tiedostoa **09-Palautuspiste.cmd**. Jos suojaus estää avaamisen, älä ohita varoitusta. Voit käyttää alla olevaa reittiä ilman tiedostoa.
 

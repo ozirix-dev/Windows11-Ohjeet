@@ -6,25 +6,31 @@
 - **Haluatko suoraan työpöydälle?** [Automaattinen kirjautuminen](#automaattinen-kirjautuminen-käynnistyksen-yhteydessä) on erillinen ohje.
 - **Ensimmäinen lataus?** [Katso latauskuva](Roope-GitHub-lataus.png). Kuvassa on esimerkkitiedosto. Valitse oman ohjeesi numero.
 
+## Lataa työkalut
+
+[![Lataa Windows11-Ohjeet-1.0.0.zip](https://img.shields.io/badge/Lataa%20ZIP-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/Windows11-Ohjeet-1.0.0.zip) **Kaikki 11 CMD-tiedostoa** · [Julkaisu ja tarkistussummat](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/tag/v1.0.0)
+
+Pura ZIP ennen käyttöä. Tarvitset yleensä vain yhden tiedoston. Voit ladata sen suoraan vihreästä painikkeesta.
+
 ## Kymmenen kuvaohjetta
 
-| Nro | Avaa ohje | Avaa kuva | Tarkista CMD | Mitä CMD tekee? |
-| --- | --- | --- | --- | --- |
-| 01 | [Miksi kone hidastelee?](ohjeet/01-Hitaus.md) | [Kuva](kuvat/01-Hitaus.png) | [01-Hitaus.cmd](cmd/01-Hitaus.cmd) | Mittaa ja avaa Tehtävienhallinnan |
-| 02 | [Mitkä ohjelmat käynnistyvät itsestään?](ohjeet/02-Kaynnistys.md) | [Kuva](kuvat/02-Kaynnistys.png) | [02-Kaynnistys.cmd](cmd/02-Kaynnistys.cmd) | Avaa käynnistysasetukset |
-| 03 | [Miten vapautan levytilaa?](ohjeet/03-Levytila.md) | [Kuva](kuvat/03-Levytila.png) | [03-Levytila.cmd](cmd/03-Levytila.cmd) | Avaa tallennustilan |
-| 04 | [Windowsin järjestelmätiedostojen korjaus](ohjeet/04-Korjaus.md) | [Kuva](kuvat/04-Korjaus.png) | [04-Korjaus.cmd](cmd/04-Korjaus.cmd) | Korjaa vasta luvalla |
-| 05 | [Windows Update jumissa?](ohjeet/05-Paivitykset.md) | [Kuva](kuvat/05-Paivitykset.png) | [05-Paivitykset.cmd](cmd/05-Paivitykset.cmd) | Avaa vianmäärityksen |
-| 06 | [Miksi netti ei toimi?](ohjeet/06-Verkko.md) | [Kuva](kuvat/06-Verkko.png) | [06-Verkko.cmd](cmd/06-Verkko.cmd) | Testaa yhteyttä |
-| 07 | [Mikä kone ja Windows-versio minulla on?](ohjeet/07-Laitetiedot.md) | [Kuva](kuvat/07-Laitetiedot.png) | [07-Laitetiedot.cmd](cmd/07-Laitetiedot.cmd) | Näyttää perustiedot |
-| 08 | [Miten vaihdan oletusselaimen?](ohjeet/08-Selain.md) | [Kuva](kuvat/08-Selain.png) | [08-Selain.cmd](cmd/08-Selain.cmd) | Avaa oletussovellukset |
-| 09 | [Miten luon palautuspisteen?](ohjeet/09-Palautuspiste.md) | [Kuva](kuvat/09-Palautuspiste.png) | [09-Palautuspiste.cmd](cmd/09-Palautuspiste.cmd) | Avaa järjestelmän suojauksen |
-| 10 | [Onko SSD-levy kunnossa?](ohjeet/10-SSD.md) | [Kuva](kuvat/10-SSD.png) | [10-SSD.cmd](cmd/10-SSD.cmd) | Lukee levyjen kuntotiedot |
+| Nro | Avaa ohje | Avaa kuva | Lataa | Tarkista CMD | Mitä CMD tekee? |
+| --- | --- | --- | --- | --- | --- |
+| 01 | [Miksi kone hidastelee?](ohjeet/01-Hitaus.md) | [Kuva](kuvat/01-Hitaus.png) | [![Lataa 01-Hitaus.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/01-Hitaus.cmd) | [01-Hitaus.cmd](cmd/01-Hitaus.cmd) | Mittaa ja avaa Tehtävienhallinnan |
+| 02 | [Mitkä ohjelmat käynnistyvät itsestään?](ohjeet/02-Kaynnistys.md) | [Kuva](kuvat/02-Kaynnistys.png) | [![Lataa 02-Kaynnistys.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/02-Kaynnistys.cmd) | [02-Kaynnistys.cmd](cmd/02-Kaynnistys.cmd) | Avaa käynnistysasetukset |
+| 03 | [Miten vapautan levytilaa?](ohjeet/03-Levytila.md) | [Kuva](kuvat/03-Levytila.png) | [![Lataa 03-Levytila.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/03-Levytila.cmd) | [03-Levytila.cmd](cmd/03-Levytila.cmd) | Avaa tallennustilan |
+| 04 | [Windowsin järjestelmätiedostojen korjaus](ohjeet/04-Korjaus.md) | [Kuva](kuvat/04-Korjaus.png) | [![Lataa 04-Korjaus.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/04-Korjaus.cmd) | [04-Korjaus.cmd](cmd/04-Korjaus.cmd) | Korjaa vasta luvalla |
+| 05 | [Windows Update jumissa?](ohjeet/05-Paivitykset.md) | [Kuva](kuvat/05-Paivitykset.png) | [![Lataa 05-Paivitykset.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/05-Paivitykset.cmd) | [05-Paivitykset.cmd](cmd/05-Paivitykset.cmd) | Avaa vianmäärityksen |
+| 06 | [Miksi netti ei toimi?](ohjeet/06-Verkko.md) | [Kuva](kuvat/06-Verkko.png) | [![Lataa 06-Verkko.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/06-Verkko.cmd) | [06-Verkko.cmd](cmd/06-Verkko.cmd) | Testaa yhteyttä |
+| 07 | [Mikä kone ja Windows-versio minulla on?](ohjeet/07-Laitetiedot.md) | [Kuva](kuvat/07-Laitetiedot.png) | [![Lataa 07-Laitetiedot.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/07-Laitetiedot.cmd) | [07-Laitetiedot.cmd](cmd/07-Laitetiedot.cmd) | Näyttää perustiedot |
+| 08 | [Miten vaihdan oletusselaimen?](ohjeet/08-Selain.md) | [Kuva](kuvat/08-Selain.png) | [![Lataa 08-Selain.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/08-Selain.cmd) | [08-Selain.cmd](cmd/08-Selain.cmd) | Avaa oletussovellukset |
+| 09 | [Miten luon palautuspisteen?](ohjeet/09-Palautuspiste.md) | [Kuva](kuvat/09-Palautuspiste.png) | [![Lataa 09-Palautuspiste.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/09-Palautuspiste.cmd) | [09-Palautuspiste.cmd](cmd/09-Palautuspiste.cmd) | Avaa järjestelmän suojauksen |
+| 10 | [Onko SSD-levy kunnossa?](ohjeet/10-SSD.md) | [Kuva](kuvat/10-SSD.png) | [![Lataa 10-SSD.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/10-SSD.cmd) | [10-SSD.cmd](cmd/10-SSD.cmd) | Lukee levyjen kuntotiedot |
 
 ## Näin käytät ohjetta
 
 1. **Ohje** sisältää vaiheet ja tulosten tulkinnan. **Kuva** avaa ison kuvan, jota voit suurentaa puhelimessa. Kuvat ovat havainnollistavia. Valikot voivat vaihdella.
-2. **CMD** avaa komennot GitHubissa. Lataa tiedosto koodin oikean yläkulman nuolesta (**Download raw file**). Jokaisessa ohjeessa on myös latauslinkki.
+2. **Lataa CMD** käynnistää latauksen. Tiedoston nimestä voit ensin lukea komennot. Jos painike ei näy, avaa tiedoston nimi ja paina latausnuolta (**Download raw file**).
 3. Avaa **Windows + E → Lataukset**. Tarkista tiedoston nimi ja kaksoisnapsauta vain valitsemaasi tiedostoa. Musta ikkuna kuuluu asiaan. Lue sen teksti ennen sulkemista.
 4. Jos lataus tai avaus estetään, **älä ohita varoitusta**. Ohjeessa on myös reitti Windowsin omilla työkaluilla.
 
@@ -32,7 +38,7 @@
 
 Komentotiedostot ovat allekirjoittamattomia. Uusista tiedostoista vain **04** käynnistää järjestelmätiedostojen korjauksen, ja se pyytää ensin luvan. Tarkista varmuuskopiot ennen korjaamista tai poistamista. **06** kokeilee yhteyttä Microsoftiin. Yksikään näistä kymmenestä ei pyydä kirjoittamaan salasanaa komentoikkunaan.
 
-**Testauksen rajat.** Ohjeet ovat suomeksi Windows 11:lle. Uusien tiedostojen PowerShell-osuudet on tarkistettu eristetyillä testitiedoilla. Käyttöä oikeassa Windows 11:ssä ei ole vielä vahvistettu.
+**Testauksen rajat.** Ohjeet ovat suomeksi Windows 11:lle. Windows 11:ssä tarkistettiin 11 tiedoston suoritusvalmius ja 26 simuloitua suorituspolkua. Kaikkia toimintoja ei ole kokeiltu käytännössä.
 
 ## Automaattinen kirjautuminen käynnistyksen yhteydessä
 
@@ -63,7 +69,9 @@ Kuvan kohdassa 4 harmaa kytkin voi tarkoittaa, että asetus on jo pois käytöst
 
 ### 3. Lataa komentotiedosto GitHubista
 
-Avaa [Roope-Autologin.cmd](Roope-Autologin.cmd). Tämä linkki vie suoraan kuvan vaiheeseen 3. Napsauta koodin yläpuolella oikealla olevaa latausnuolta (**Download raw file**).
+[![Lataa Roope-Autologin.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/Roope-Autologin.cmd) **Roope-Autologin.cmd**
+
+Jos haluat tarkistaa komennot ennen latausta, avaa [Roope-Autologin.cmd](Roope-Autologin.cmd). Tämä linkki vie suoraan kuvan vaiheeseen 3. Napsauta koodin yläpuolella oikealla olevaa latausnuolta (**Download raw file**).
 
 Jos selain kysyy tallennuspaikkaa, valitse **Lataukset** ja paina **Tallenna**. Jos lataus alkaa heti, paina selaimessa **Ctrl + J** ja valitse tiedoston vierestä **Näytä kansiossa**. Jos tiedosto on muussa kansiossa, voit siirtää sen Lataukset-kansioon. Jos selain estää latauksen, pysähdy ja pyydä apua.
 

@@ -4,7 +4,9 @@
 
 **Poisto voi olla pysyvä.** CMD avaa tallennustilan. Sinä valitset poistettavat kohteet ja vahvistat poiston. Jos levy varoittaa viasta, katso ensin [SSD-ohje](10-SSD.md).
 
-**[Lataa 03-Levytila.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/raw/refs/heads/main/cmd/03-Levytila.cmd)** · [Näin lataat tiedoston](../Roope-GitHub-lataus.png)
+**[Lataa 03-Levytila.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.0.0/03-Levytila.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
+
+Jos käytät kuvan latausnuolta, avaa ensin **Tarkista komennot**. Kuvan esimerkin sijaan valitse **03-Levytila.cmd**.
 
 Tallenna tiedosto **Lataukset**-kansioon. Paina **Windows + E**, avaa **Lataukset** ja kaksoisnapsauta tiedostoa **03-Levytila.cmd**. Jos suojaus estää avaamisen, älä ohita varoitusta. Voit käyttää alla olevaa reittiä ilman tiedostoa.
 
