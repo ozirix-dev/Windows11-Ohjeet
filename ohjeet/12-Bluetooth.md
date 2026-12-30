@@ -23,8 +23,8 @@ Jos kuulokkeet yhdistyvät yhä puhelimeen, katkaise niiden yhteys puhelimesta k
 
 ## Vaihtoehtoinen komentotiedosto
 
-**Avaa Bluetooth-asetukset.** Apuri avaa vain ikkunan. Tiedosto on allekirjoittamaton. [Tarkista komennot](https://github.com/ozirix-dev/Windows11-Ohjeet/blob/v1.1.0/cmd/12-Bluetooth.cmd) ennen käyttöä. Älä ohita suojausta.
+**Avaa Bluetooth-asetukset.** Apuri avaa vain ikkunan. Tiedosto on allekirjoittamaton. [Tarkista komennot](https://github.com/ozirix-dev/Windows11-Ohjeet/blob/v1.1.1/cmd/12-Bluetooth.cmd) ennen käyttöä. Älä ohita suojausta.
 
-[![Lataa 12-Bluetooth.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.0/12-Bluetooth.cmd)
+[![Lataa 12-Bluetooth.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.1/12-Bluetooth.cmd)
 
 Paina **Windows + E**, avaa **Lataukset** ja tarkista nimi **12-Bluetooth.cmd** ennen kaksoisnapsautusta. Jos avaaminen estetään, noudata yllä olevia ohjeita ilman tiedostoa.

@@ -23,8 +23,8 @@ Jos puhelin vain latautuu, kokeile toista kaapelia. Pelkästään pilvessä olev
 
 ## Vaihtoehtoinen komentotiedosto
 
-**Avaa Tämä tietokone.** Apuri avaa vain ikkunan. Tiedosto on allekirjoittamaton. [Tarkista komennot](https://github.com/ozirix-dev/Windows11-Ohjeet/blob/v1.1.0/cmd/17-Kuvat.cmd) ennen käyttöä. Älä ohita suojausta.
+**Avaa Tämä tietokone.** Apuri avaa vain ikkunan. Tiedosto on allekirjoittamaton. [Tarkista komennot](https://github.com/ozirix-dev/Windows11-Ohjeet/blob/v1.1.1/cmd/17-Kuvat.cmd) ennen käyttöä. Älä ohita suojausta.
 
-[![Lataa 17-Kuvat.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.0/17-Kuvat.cmd)
+[![Lataa 17-Kuvat.cmd](https://img.shields.io/badge/Lataa%20CMD-18733C?style=for-the-badge)](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.1/17-Kuvat.cmd)
 
 Paina **Windows + E**, avaa **Lataukset** ja tarkista nimi **17-Kuvat.cmd** ennen kaksoisnapsautusta. Jos avaaminen estetään, noudata yllä olevia ohjeita ilman tiedostoa.

@@ -4,7 +4,7 @@
 
 CMD avaa oletussovellukset. Päätä itse, minkä jo asennetun selaimen haluat. Kirjaa aiemman selaimen nimi ennen vaihtoa.
 
-**[Lataa 08-Selain.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.0/08-Selain.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
+**[Lataa 08-Selain.cmd](https://github.com/ozirix-dev/Windows11-Ohjeet/releases/download/v1.1.1/08-Selain.cmd)** · [Latausnuoli kuvassa](../Roope-GitHub-lataus.png)
 
 Jos käytät kuvan latausnuolta, avaa ensin **Tarkista komennot**. Kuvan esimerkin sijaan valitse **08-Selain.cmd**.
 

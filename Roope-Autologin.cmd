@@ -1,8 +1,8 @@
 @echo off
-setlocal
+setlocal EnableExtensions DisableDelayedExpansion
+cd /d "%SystemRoot%\System32" || exit /b 1
 chcp 65001 >nul
 title Roope - Windows 11
-cd /d "%SystemRoot%\System32"
 echo Hei Roope! Ladataan Microsoftin Autologon ja tarkistetaan allekirjoitus.
 echo.
 echo Kun automaattikirjautuminen on käytössä, kuka tahansa koneen
